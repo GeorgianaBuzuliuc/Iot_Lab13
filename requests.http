@@ -1,0 +1,21 @@
+### Login
+POST http://localhost:5000/auth
+Content-Type: application/json
+
+{
+    "username": "user1",
+    "password": "parola1"
+}
+
+
+GET http://localhost:5000/sensor/data
+Authorization: TOKEN
+
+
+POST http://localhost:5000/sensor/config
+Content-Type: application/json
+Authorization: Bearer TOKEN
+
+{
+    "sampling_rate": 10
+}
